@@ -286,7 +286,7 @@ The cutaway building is an illustration, not a picture of any site on the regist
 ## 📁 Project Structure
 
 ```
-secondlife/
+second-life-dublin/
 ├── 📋 requirements.txt                Data pipeline dependencies
 ├── 📋 requirements-assistant.txt      Extra dependencies for the assistant
 ├── ⚙️ run-assistant.ps1               Windows launcher for the assistant
@@ -326,9 +326,11 @@ secondlife/
 
 ## 🛠️ Local Development
 
-You'll need Python 3.11 or newer and Node.js. Ollama is only needed for the assistant. Run everything from the `secondlife/` folder.
+You'll need Python 3.11 or newer and Node.js. Ollama is only needed for the assistant. Run everything from the project folder.
 
 ```bash
+git clone https://github.com/abinashprasana/second-life-dublin.git
+cd second-life-dublin
 pip install -r requirements.txt
 ```
 
